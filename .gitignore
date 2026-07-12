@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Training artifacts - regenerate locally, don't commit large binaries
+models/*.zip
+logs/*.csv
+logs/tensorboard/
+videos/*.mp4
+plots/*.png
+
+!models/.gitkeep
+!logs/.gitkeep
+!videos/.gitkeep
+!plots/.gitkeep
